@@ -1,0 +1,26 @@
+[package]
+name = "mockey"
+version = "0.1.0"
+edition = "2021"
+description = "MộcKey - bộ gõ tiếng Việt cho Windows"
+authors = ["teriods"]
+license = "MIT"
+repository = "https://github.com/teriods/MocKey"
+publish = false
+
+[lib]
+name = "mockey"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mockey"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
